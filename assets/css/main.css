@@ -2362,14 +2362,14 @@ header {
 }
 
 .header-bottom {
-    padding: 20px 0;
+    padding: 12px 0;
     -webkit-transition: all ease 0.3s;
     -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
 }
 
 .header-bottom.active {
-    background: #693ff5;
+    background: #ff8612;
     position: fixed;
     top: 0;
     left: 0;
@@ -2765,9 +2765,9 @@ header {
 .browse-item:hover,
 .browse-item.active {
     color: #ffffff;
-    background: -moz-linear-gradient(88deg, #432eb9 4%, #6e48d3 58%, #9961ec 100%);
-    background: -webkit-linear-gradient(88deg, #432eb9 4%, #6e48d3 58%, #9961ec 100%);
-    background: -ms-linear-gradient(88deg, #432eb9 4%, #6e48d3 58%, #9961ec 100%);
+    background: -moz-linear-gradient(88deg, #005bff 4%, #006bff 58%, #007bff 100%);
+    background: -webkit-linear-gradient(88deg, #005bff 4%, #006bff 58%, #007bff 100%);
+    background: -ms-linear-gradient(88deg, #005bff 4%, #006bff 58%, #007bff 100%);
 }
 
 .browse-slider-section {
@@ -3038,9 +3038,9 @@ header {
 
 .browse-item-2 .badges {
     border-radius: 50%;
-    background: -moz-linear-gradient(-73deg, #432eb9 4%, #6e48d3 58%, #9961ec 100%);
-    background: -webkit-linear-gradient(-73deg, #432eb9 4%, #6e48d3 58%, #9961ec 100%);
-    background: -ms-linear-gradient(-73deg, #432eb9 4%, #6e48d3 58%, #9961ec 100%);
+    background: -moz-linear-gradient(-73deg, #ff9612 4%, #ff8612 58%, #ff7612 100%);
+    background: -webkit-linear-gradient(-73deg, #ff9612 4%, #ff8612 58%, #ff7612 100%);
+    background: -ms-linear-gradient(-73deg, #ff9612 4%, #ff8612 58%, #ff7612 100%);
     box-shadow: 0px 6px 10px 0px rgba(55, 34, 154, 0.22);
     color: #ffffff;
     font-size: 13px;
@@ -3151,9 +3151,9 @@ header {
     line-height: 40px;
     font-size: 16px;
     text-transform: uppercase;
-    background: -moz-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -webkit-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
+    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     box-shadow: 0px 3px 5px 0px rgba(162, 44, 202, 0.3);
 }
 
@@ -3183,18 +3183,18 @@ header {
     -webkit-border-radius: 50%;
     -moz-border-radius: 50%;
     border-radius: 50%;
-    background: -moz-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -webkit-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
+    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     top: 3px;
     left: 3px;
     display: block;
 }
 
 .widget .ui-slider-range {
-    background: -moz-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -webkit-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
+    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
 }
 
 .widget .ui-widget.ui-widget-content {
@@ -6150,9 +6150,9 @@ div[class*="auction"] .custom-button {
     -webkit-border-radius: 50%;
     -moz-border-radius: 50%;
     border-radius: 50%;
-    background: -moz-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -webkit-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
+    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     box-shadow: 0px 3px 5px 0px rgba(162, 44, 202, 0.3);
     color: #ffffff;
     top: 15px;
@@ -6539,9 +6539,9 @@ div[class*="auction"] .custom-button {
 
 .faq-item .faq-title .right-icon {
     border-radius: 50%;
-    background: -moz-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
-    background: -webkit-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
-    background: -ms-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
+    background: -moz-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
+    background: -webkit-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
+    background: -ms-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     width: 40px;
     height: 40px;
     line-height: 40px;
@@ -6797,9 +6797,9 @@ div[class*="auction"] .custom-button {
 .pagination li a.active,
 .pagination li a:hover {
     color: #ffffff;
-    background: -moz-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -webkit-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #942dd9 100%);
+    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
+    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
 }
 
 
@@ -8333,13 +8333,14 @@ div[class*="auction"] .custom-button {
     -webkit-transform: translateY(150px);
     -ms-transform: translateY(150px);
     transform: translateY(150px);
-    background: #ee4730;
+    background: #007bff;
     text-align: center;
     font-size: 16px;
 }
 
 .scrollToTop:hover {
     color: #ffffff;
+    background: #ff8612;
 }
 
 .scrollToTop.active {
@@ -8364,9 +8365,9 @@ div[class*="auction"] .custom-button {
     text-transform: uppercase;
     padding: 12px 30px 10px;
     font-size: 18px;
-    background: -moz-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
-    background: -ms-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
-    background: -webkit-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
+    background: -moz-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
+    background: -ms-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
+    background: -webkit-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     box-shadow: -1.04px 4.891px 20px 0px rgba(69, 49, 183, 0.5);
     font-family: "Roboto", sans-serif;
 }
@@ -8401,9 +8402,9 @@ div[class*="auction"] .custom-button {
 }
 
 .custom-button.active:hover {
-    background: -moz-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
-    background: -ms-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
-    background: -webkit-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
+    background: -moz-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
+    background: -ms-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
+    background: -webkit-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     box-shadow: -1.04px 4.891px 20px 0px rgba(69, 49, 183, 0.5);
     border-color: #ee4730;
     color: #ffffff;
@@ -8631,9 +8632,9 @@ button.custom-button {
 
 .normal-button:hover {
     color: #ffffff;
-    background: -moz-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
-    background: -ms-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
-    background: -webkit-linear-gradient(90deg, #3da9f5 0%, #683df5 100%);
+    background: -moz-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
+    background: -ms-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
+    background: -webkit-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     box-shadow: -1.04px 4.891px 20px 0px rgba(69, 49, 183, 0.5);
 }
 
