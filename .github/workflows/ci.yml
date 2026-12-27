@@ -1,0 +1,40 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - run: |
+          python - <<'PYTEST'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          class Document(HTMLParser):
+              language = None
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'html':
+                      self.language = dict(attrs).get('lang')
+          for page in Path('.').glob('*.html'):
+              text = page.read_text()
+              doc = Document()
+              doc.feed(text)
+              assert doc.language and '<title>' in text, page
+              if page.name == 'index.html':
+                  assert doc.language == 'fr'
+              if 'http://188.225.18.145/' in text:
+                  print(f'::warning file={page}::External HTTP assets require review before publication')
+          PYTEST
